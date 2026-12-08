@@ -101,9 +101,9 @@ O banco **Filmes** tem 5 tabelas:
 
 ```mermaid
 erDiagram
-    Filmes ||--o{ ElencoFilme  : "tem no elenco"
-    Atores ||--o{ ElencoFilme  : "atua em"
-    Filmes ||--o{ FilmesGenero : "é classificado em"
+    Filmes ||--o{ ElencoFilme  : "elenco"
+    Atores ||--o{ ElencoFilme  : "atua"
+    Filmes ||--o{ FilmesGenero : "gênero"
     Generos ||--o{ FilmesGenero : "classifica"
 
     Filmes {
